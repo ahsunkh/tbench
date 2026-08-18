@@ -1,0 +1,11 @@
+{
+  "records_applied": 10,
+  "records_valid": 34,
+  "segments_scanned": 5,
+  "torn_segments": [
+    "seg-00002.wal",
+    "seg-00005.wal"
+  ],
+  "txns_committed": 8,
+  "txns_discarded": 3
+}

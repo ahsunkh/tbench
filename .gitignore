@@ -1,0 +1,57 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Local / temporary files
+*.tmp
+*.temp
+*.bak
+.DS_Store
+
+# Project scratch / generated work
+work/
+scratch/
+tmp/
+
+# Generated benchmark artifacts
+jobs/
+runs/
+
+# Local documentation / internal notes
+HANDOFF.md
+
+# Credentials / keys
+*.pem
+*.key
+*.secret
+credentials.json
+secrets.json
+
+# OS files
+Thumbs.db
